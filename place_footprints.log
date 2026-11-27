@@ -1,0 +1,58 @@
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 674:Plugin executed on: 'darwin'
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 675:Plugin executed with python version: '3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]'
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 676:KiCad build version: 10.0.7
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 677:Plugin version: 5.0.0
+
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 678:Frame repr: <wx._core.Frame object at 0x13b06a3a0>
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D14 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D12 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D11 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D10 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D3 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D16 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D8 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D15 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D13 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D6 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D5 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint H2 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D1 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW4 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW5 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D9 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint J1 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW6 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW7 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint H4 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW8 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint H1 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW3 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D2 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint D7 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U1 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW1 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW2 on root level
+11-26 18:41:14 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 717:Reference footprint='D9'
+11-26 18:41:15 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 858:Reference designator is: D
+11-26 18:41:15 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 859:Reference number is: 9
+11-26 18:41:15 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 891:Sorted and filtered list:
+['D5', 'D6', 'D7', 'D8', 'D9', 'D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16']
+11-26 18:41:15 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 376:wx.Colour(38, 38, 38, 255)
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 507:'2.75'
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 553:Preparing config for reference linear
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 573:Saving config file
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 575:Saved the config file
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 929:Footprints to place:
+['D9', 'D10', 'D11', 'D12']
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.place_footprints 396:Starting placing with linear layout
+11-26 18:41:23 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 973:Fatal error when executing place footprints
+Traceback (most recent call last):
+  File "/Users/bengold/Documents/KiCad/10.0/3rdparty//plugins/com_github_MitjaNemec_PlaceFootprints/action_place_footprints.py", line 968, in Run
+    placer.place_linear(footprints_to_place, ref_fp_ref, step_x, step_y, step, rotation,
+  File "/Users/bengold/Documents/KiCad/10.0/3rdparty//plugins/com_github_MitjaNemec_PlaceFootprints/place_footprints.py", line 423, in place_linear
+    self.replicate_fp_text_items(ref_fp, fp)
+  File "/Users/bengold/Documents/KiCad/10.0/3rdparty//plugins/com_github_MitjaNemec_PlaceFootprints/place_footprints.py", line 500, in replicate_fp_text_items
+    raise LookupError(
+LookupError: Footprint: D12 has different number of text items (3)
+than selected footprint: D9 (5)
