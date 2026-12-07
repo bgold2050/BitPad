@@ -1,0 +1,20 @@
+#pragma once
+
+#define I2C_DRIVER I2CD1
+#define I2C1_SDA_PIN GP6
+#define I2C1_SCL_PIN GP7
+
+#define OLED_DISPLAY_128X64
+#define OLED_DISPLAY_ADDRESS 0x3C
+#define OLED_TIMEOUT 30000
+
+#define ENCODER_A_PINS { GP4 }
+#define ENCODER_B_PINS { GP3 }
+#define ENCODER_RESOLUTION 4
+
+#define WS2812_DI_PIN GP0
+#define RGBLIGHT_LED_COUNT 7
+#define RGBLIGHT_LIMIT_VAL 100
+#define RGBLIGHT_SLEEP
+
+#define DEBOUNCE 5

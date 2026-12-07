@@ -1,17 +1,17 @@
 {
-    "keyboard_name": "BenPad",
+    "keyboard_name": "OrpheusPad",
     "manufacturer": "Ben",
     "maintainer": "Ben",
     "processor": "RP2040",
     "bootloader": "rp2040",
     "usb": {
         "vid": "0xFEED",
-        "pid": "0x0008",
+        "pid": "0x6060",
         "device_version": "1.0.0"
     },
     "matrix_pins": {
-        "rows": ["GP0", "GP1"],
-        "cols": ["GP2", "GP3", "GP4", "GP5"]
+        "rows": ["GP2", "GP1"],
+        "cols": ["GP29", "GP28", "GP27", "GP26"]
     },
     "diode_direction": "COL2ROW",
     "layouts": {
